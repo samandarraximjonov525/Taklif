@@ -1,0 +1,2 @@
+# Taklif
+taklifnomangizni yarating
